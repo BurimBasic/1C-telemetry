@@ -1,0 +1,7 @@
+# GitHub storage and CI budget — owner policy, 2026-12-17
+
+Mandatory for new and resumed work. The account-wide policy is maintained in [RemoteAdmin/GITHUB_STORAGE_POLICY.md](https://github.com/BurimBasic/RemoteAdmin/blob/main/GITHUB_STORAGE_POLICY.md). The shared target is 250 MB live Actions artifacts (50 MB OFFICE20, 100 MB RemoteAdmin, 100 MB all other repos combined); alert at 300 MB and stop optional uploads at 400 MB. These are operational thresholds, not accrued billing.
+
+- Keep Git source/history, genuine accepted release and rollback, current beta, required unique evidence. Never automatically delete releases, tags, commits, logs or runs.
+- Routine CI must not upload heavy binaries or duplicate source snapshots. Deduplicate unchanged SHA/matrix/toolchain and avoid duplicate push/PR builds. Temporary successful candidate artifacts: 1–3 days only on explicit need; successful evidence target 3 days, failed evidence up to 7 days or required project-specific retention until verified protected receipt. Use authorized local/self-hosted infrastructure where available; no unapproved paid runner usage.
+- Before cleanup, inventory exact IDs and verify active/accepted/rollback/unique evidence and protected copies; delete only authorized verified unused artifacts. Recheck inventory. Keep uncertain artifacts and report. Never infer identical binary bytes from source SHA. Existing stricter safety/acceptance rules remain in force. Daily account-wide monitoring is independent of CI.
